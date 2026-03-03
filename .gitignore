@@ -1,0 +1,8 @@
+# Ignore all files and folders by default
+*
+
+# Un-ignore the public directory and its contents
+!public/
+
+# Don't ignore the .gitignore file itself
+!.gitignore
